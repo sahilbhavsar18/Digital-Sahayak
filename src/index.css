@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-en: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-gu: 'Noto Sans Gujarati', 'Inter', sans-serif;
+    --font-hi: 'Noto Sans Devanagari', 'Inter', sans-serif;
+  }
+
+  html {
+    font-family: var(--font-en);
+    color: #0f172a;
+    background-color: #ffffff;
+  }
+
+  html[lang='gu'] {
+    font-family: var(--font-gu);
+  }
+
+  html[lang='hi'] {
+    font-family: var(--font-hi);
+  }
+
+  body {
+    margin: 0;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c8530e;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

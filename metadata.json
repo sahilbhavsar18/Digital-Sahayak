@@ -1,0 +1,6 @@
+{
+  "name": "Sahil Digital Services",
+  "description": "Independent online application and form-filling assistance serving applicants across Gujarat. Understand required documents and receive personal assistance through WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
